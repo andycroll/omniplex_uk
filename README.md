@@ -159,6 +159,10 @@ Bump the version, merge, then run the **Release Gem** workflow in GitHub
 Actions. It runs the tests, tags the version and publishes the gem through
 RubyGems trusted publishing.
 
+## Versioning
+
+This gem follows [Semantic Versioning](https://semver.org). Only the latest release gets fixes, including security fixes.
+
 ## Contributing
 
 1. Fork it
